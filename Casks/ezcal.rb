@@ -1,6 +1,6 @@
 cask "ezcal" do
-  version "1.2.10"
-  sha256 "2da33e12dfb4ceb5b6087351827d6bf238f9af503f3f29c0526c657889454846"
+  version "1.2.11"
+  sha256 "3edf80a357bbbba838435692cdbbbac55d8a78051e8a4456645e7cd571b0cb39"
 
   url "https://github.com/kamden-rasmussen/homebrew-tap/releases/download/ezcal-v#{version}/EZCal-#{version}.zip"
   name "EZCal"
